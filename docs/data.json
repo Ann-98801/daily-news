@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 17:55:19 (北京时间)",
+  "updated_at": "2026-11-29 01:59:59 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -8,12 +8,6 @@
         {
           "source_name": "新华社",
           "items": [
-            {
-              "title": "腾讯生命科学实验室以第一单位首登《Nature》 从头设计双靶点多肽，AI药物研发迎来双突破 - 新华网",
-              "summary": "腾讯生命科学实验室以第一单位首登《Nature》 从头设计双靶点多肽，AI药物研发迎来双突破 新华网",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54RWwtcUlxU196dHlScmJBYzJySGFDNXFSRk1USXpwLVdYZ2MyYXdSSmU3WmRNeWpZTDBSdnRoV0paT05mNERJRFBacFgxQXVxMTlKS05wVV9mc2VVZEUzMVJWcWM0cmFfZFliVGo3dzRGZmR2dDlDTjZOSlVnUQ?oc=5",
-              "source": "新华社"
-            },
             {
               "title": "新华网_与山盟与水盟与兴安盟 - 新华网",
               "summary": "新华网_与山盟与水盟与兴安盟 新华网",
@@ -37,6 +31,12 @@
               "summary": "11·29 为你而i 新华网",
               "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMm8xTEozeEQtbkFqcnJYdEZ5Mnp0Y0h5WlJ3d2RzMWdHR2IxcWtmOE1aUncyZ29RRVljaWpjQWxFMkJ1SHhFc25ZR1oxYWVaeDNyNlZQMkhjdDFPOWxnOHBqNHZydU9ZVUxfR252aExpenhpdVQxWFhIdHExQ1ppZnpZLVVRZw?oc=5",
               "source": "新华社"
+            },
+            {
+              "title": "新华网_让新闻离你更近 - 新华网",
+              "summary": "新华网_让新闻离你更近 新华网",
+              "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE5FdWV6S1M3MF9oYnROX0tuQkJLWEhDQmVGUWdYbzAzbjNvd3BRdElPSlVua05Pdw?oc=5",
+              "source": "新华社"
             }
           ]
         },
@@ -44,15 +44,15 @@
           "source_name": "人民日报",
           "items": [
             {
-              "title": "人民网_网上的人民日报 - 人民网",
-              "summary": "人民网_网上的人民日报 人民网",
-              "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9EQUtjSm9pa2h6Yk9uc2RCZkhvTFVyaERuQ1RHY2ZUV29jekU4bWdzdFJFbEw5blk1dnhHODNwVQ?oc=5",
+              "title": "责编：任成琦 汪灵犀 邮箱：gtbhwb@people.cn - 人民日报",
+              "summary": "责编：任成琦 汪灵犀 邮箱：gtbhwb@people.cn 人民日报",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV3BCZjN4NVprSzNvSXMtcFA3ZHJ5cFdLb2hucWRhcHZvSi1vcWhmaXc4Vlk0Vk5UbmRPOHBqWk9tZVZweDFBMVo3S0ZrTG5HT0FTeEVkMkttQV9xUjVVb3BqaVlXUVV0T3dOUnJFTHFuT2pJRy1zUU84NE8tZHpZbWR5Zw?oc=5",
               "source": "人民日报"
             },
             {
-              "title": "人民日报图文数据库（1946-2026） - 人民日报",
-              "summary": "人民日报图文数据库（1946-2026） 人民日报",
-              "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1pVWJKRXlxSjNSVC0yRGJsRHdUbDRBNzdNc2hDV3VJcFdKQmhsT0oxbnh6Q3E2cEVWcERrYm0xWWs?oc=5",
+              "title": "地下车库竟装上健身器材（身边事） - 人民网",
+              "summary": "地下车库竟装上健身器材（身边事） 人民网",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GalRxZ2dUaDkyRUk0Z2g5RHNSQ3FPd0xqNkF5U2JQTUxMaW01QnBzUC1NeW5TVWgwTWFES1BJWk5sOF9mZlh4enM1STIzRzhhSmkxUEItMUlDYnZyOGc0VGhraEt1TlhzYkFBeDUzYw?oc=5",
               "source": "人民日报"
             },
             {
@@ -68,9 +68,9 @@
               "source": "人民日报"
             },
             {
-              "title": "前10月规上工业企业利润同比增长16.0% - 人民网",
-              "summary": "前10月规上工业企业利润同比增长16.0% 人民网",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAycnh6WS1KdXBWQjREMUZIVkxiMWs5VE9fSmNOOFRHX0JuQ2JwWDdTMHF4ekQxZGF2NkdGem5FUnJvU3VmblAzMTYzTm91Y1JMRmtuYUYzcWUxOXJnMzZzNXBvWUdnYWV5c1E?oc=5",
+              "title": "专利导航赋能创新 天津新材料产业找准发展新赛道 - 人民网",
+              "summary": "专利导航赋能创新 天津新材料产业找准发展新赛道 人民网",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yVWpaSjZBSDlpMThWWG5ob016dXR3bW85cDlXaHdENHFrMEhpYzRxa28zYjRPVEMtX3NUQUNmdTVRU0d2clpQbmdQRFhfU2Zab0RmZGVWTUV2NW5ic3pUdXN1MEtvYjQyT1E?oc=5",
               "source": "人民日报"
             }
           ]
@@ -85,15 +85,15 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-              "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-              "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
+              "title": "Argentina's bid to stop Falklands oil drilling rejected",
+              "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its clai…",
+              "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
             {
-              "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-              "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-              "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+              "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+              "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+              "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             }
           ]
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candi…",
-              "summary": "Taiwan's voters were choosing mayors and county chiefs ​on Saturday in an election that will gauge party support ahead of the island's 2028…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0aa5060d4943408ae664d15d8f7704&url=https%3a%2f%2fwww.reuters.com%2fworld%2fchina%2ftaiwan-votes-key-local-elections-china-looks-2026-11-28%2f&c=9148782700311636366&mkt=en-us",
+              "title": "Behind Kaapo Kakko, Kraken look for home-and-home sweep of Oilers",
+              "summary": "Kaapo Kakko seems to have found a home on the Seattle Kraken's second line with Matty Beniers and Mackie Samoskevich.",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b169e2d354286bdc0d3fcf29c9486&url=https%3a%2f%2fwww.reuters.com%2fsports%2fnhl%2fbehind-kaapo-kakko-kraken-look-home-and-home-sweep-oilers--flm-2026-11-28%2f&c=12033576483841009584&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "曝后会友期只剩三组嘉宾",
-          "hot_value": "1129941",
-          "link": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%8F%AA%E5%89%A9%E4%B8%89%E7%BB%84%E5%98%89%E5%AE%BE%23"
+          "title": "户籍工作人员把刘招男改成刘照嫣",
+          "hot_value": "514616",
+          "link": "https://s.weibo.com/weibo?q=%23%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3%23"
         },
         {
           "rank": 2,
-          "title": "神23神24航天员在轨交接仪式",
-          "hot_value": "830401",
-          "link": "https://s.weibo.com/weibo?q=%23%E7%A5%9E23%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5%E4%BB%AA%E5%BC%8F%23"
+          "title": "司机送还遗失手机收100元乘客报警",
+          "hot_value": "354717",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%23"
         },
         {
           "rank": 3,
-          "title": "物流网络持续织密夯实高质量发展根基",
-          "hot_value": "668615",
-          "link": "https://s.weibo.com/weibo?q=%23%E7%89%A9%E6%B5%81%E7%BD%91%E7%BB%9C%E6%8C%81%E7%BB%AD%E7%BB%87%E5%AF%86%E5%A4%AF%E5%AE%9E%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%E6%A0%B9%E5%9F%BA%23"
+          "title": "冰雪旅游全域升温燃动冬日文旅",
+          "hot_value": "281778",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%86%B0%E9%9B%AA%E6%97%85%E6%B8%B8%E5%85%A8%E5%9F%9F%E5%8D%87%E6%B8%A9%E7%87%83%E5%8A%A8%E5%86%AC%E6%97%A5%E6%96%87%E6%97%85%23"
         },
         {
           "rank": 4,
-          "title": "一键停洗充用车更轻松",
-          "hot_value": "627915",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E9%94%AE%E5%81%9C%E6%B4%97%E5%85%85%E7%94%A8%E8%BD%A6%E6%9B%B4%E8%BD%BB%E6%9D%BE%23"
+          "title": "霍启山娜然宣布恋情",
+          "hot_value": "262712",
+          "link": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%23"
         },
         {
           "rank": 5,
-          "title": "大额存单10万元就能买了",
-          "hot_value": "598441",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E5%85%83%E5%B0%B1%E8%83%BD%E4%B9%B0%E4%BA%86%23"
+          "title": "厉娜察觉被点煤气灯",
+          "hot_value": "262623",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E5%AF%9F%E8%A7%89%E8%A2%AB%E7%82%B9%E7%85%A4%E6%B0%94%E7%81%AF%23"
         }
       ]
     }
