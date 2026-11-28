@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 01:59:59 (北京时间)",
+  "updated_at": "2026-11-29 07:27:07 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Behind Kaapo Kakko, Kraken look for home-and-home sweep of Oilers",
-              "summary": "Kaapo Kakko seems to have found a home on the Seattle Kraken's second line with Matty Beniers and Mackie Samoskevich.",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b169e2d354286bdc0d3fcf29c9486&url=https%3a%2f%2fwww.reuters.com%2fsports%2fnhl%2fbehind-kaapo-kakko-kraken-look-home-and-home-sweep-oilers--flm-2026-11-28%2f&c=12033576483841009584&mkt=en-us",
+              "title": "Ruling party makes gains in Taiwan local elections watched by China",
+              "summary": "Taiwan's voters were choosing mayors and county chiefs ​on Saturday in an election that will gauge party support ahead of the island's 2028…",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b634a2cfb439cb01f30c3bdd2fb33&url=https%3a%2f%2fwww.reuters.com%2fworld%2fchina%2ftaiwan-votes-key-local-elections-china-looks-2026-11-28%2f&c=9148782700311636366&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "户籍工作人员把刘招男改成刘照嫣",
-          "hot_value": "514616",
-          "link": "https://s.weibo.com/weibo?q=%23%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3%23"
+          "title": "司机送还遗失手机收100元乘客报警",
+          "hot_value": "813096",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%23"
         },
         {
           "rank": 2,
-          "title": "司机送还遗失手机收100元乘客报警",
-          "hot_value": "354717",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%23"
+          "title": "户籍工作人员把刘招男改成刘照嫣",
+          "hot_value": "596162",
+          "link": "https://s.weibo.com/weibo?q=%23%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3%23"
         },
         {
           "rank": 3,
           "title": "冰雪旅游全域升温燃动冬日文旅",
-          "hot_value": "281778",
+          "hot_value": "461049",
           "link": "https://s.weibo.com/weibo?q=%23%E5%86%B0%E9%9B%AA%E6%97%85%E6%B8%B8%E5%85%A8%E5%9F%9F%E5%8D%87%E6%B8%A9%E7%87%83%E5%8A%A8%E5%86%AC%E6%97%A5%E6%96%87%E6%97%85%23"
         },
         {
           "rank": 4,
           "title": "霍启山娜然宣布恋情",
-          "hot_value": "262712",
+          "hot_value": "336016",
           "link": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%23"
         },
         {
           "rank": 5,
-          "title": "厉娜察觉被点煤气灯",
-          "hot_value": "262623",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E5%AF%9F%E8%A7%89%E8%A2%AB%E7%82%B9%E7%85%A4%E6%B0%94%E7%81%AF%23"
+          "title": "宇树机器人杀进美国达人秀总决赛",
+          "hot_value": "118251",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B%23"
         }
       ]
     }
