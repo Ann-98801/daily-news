@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 14:16:34 (北京时间)",
+  "updated_at": "2026-11-30 00:03:30 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -8,24 +8,6 @@
         {
           "source_name": "新华社",
           "items": [
-            {
-              "title": "五部门部署家庭友好型工作场所建设 - 新华网",
-              "summary": "五部门部署家庭友好型工作场所建设 新华网",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMWEtiS0xBWDAzbFBwcXBTaG1NZVlwajM0aU9vM0VaeHRMdlU4cTZZemZXNXdMcFBpaHVNTnVTRE1NMWVuX25OcFQyU2tCNXdVQTROYkwxOVBYTW9ZUEVCU1JzNi1JOWNJMHZXYUpRMkU0M25lbEw0?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "11·29 为你而i - 新华网",
-              "summary": "11·29 为你而i 新华网",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMm8xTEozeEQtbkFqcnJYdEZ5Mnp0Y0h5WlJ3d2RzMWdHR2IxcWtmOE1aUncyZ29RRVljaWpjQWxFMkJ1SHhFc25ZR1oxYWVaeDNyNlZQMkhjdDFPOWxnOHBqNHZydU9ZVUxfR252aExpenhpdVQxWFhIdHExQ1ppZnpZLVVRZw?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "直播：第五届赣南脐橙国际博览会开幕式 - 新华网",
-              "summary": "直播：第五届赣南脐橙国际博览会开幕式 新华网",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wUzF1Zzl2eEVWcUd3WlJ1ZTNURUx1ZjNBMGtLMXFkWWM0cm9GSEdPeDRtaDVUamFtRjhsMElKcjlhaklFMUZ6S0VUWUJfM3ZINU9hTGg4NA?oc=5",
-              "source": "新华社"
-            },
             {
               "title": "新华网_让新闻离你更近 - 新华网",
               "summary": "新华网_让新闻离你更近 新华网",
@@ -37,6 +19,24 @@
               "summary": "中国共产党第二十届中央领导机构 新华网",
               "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWVTBoZDBPUFlpaGlhTEx0Unh1bktrX3Y5V3E4a3NlUlNxWDJhblp3dnBPRXMxSl9OOTRGckpMT1ZIMWtkVnZLdmhrUnY?oc=5",
               "source": "新华社"
+            },
+            {
+              "title": "2027年度“国考”开考 270.4万人参加考试 - 新华网",
+              "summary": "2027年度“国考”开考 270.4万人参加考试 新华网",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFpReW1RSTZiMURjZkxhVm96WEQ1NlZFaDd0bzZScldLOFNQRzRMenVsZ3ZYRmx2dHUxeEJMdy1rZndwQWQ5XzlyanBueXJuUHJmTUVnZVQ0eWtGd1JWSjF4Z3NwUVJ1b1Y4RXdFa01CSUVJblJjOWxvN3A0dEFLQldZQQ?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "新华网_与山盟与水盟与兴安盟 - 新华网",
+              "summary": "新华网_与山盟与水盟与兴安盟 新华网",
+              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WUklJUm9JaUZhcGdSOWdGTjZOZjJ0WHROUmVSTjJDbG03M19scThmdXNob0J5eUpkZXBXa29lQXVvRnpaSEF5d3NNY2gwR3YtX1pPQQ?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "五部门部署家庭友好型工作场所建设 - 新华网",
+              "summary": "五部门部署家庭友好型工作场所建设 新华网",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMWEtiS0xBWDAzbFBwcXBTaG1NZVlwajM0aU9vM0VaeHRMdlU4cTZZemZXNXdMcFBpaHVNTnVTRE1NMWVuX25OcFQyU2tCNXdVQTROYkwxOVBYTW9ZUEVCU1JzNi1JOWNJMHZXYUpRMkU0M25lbEw0?oc=5",
+              "source": "新华社"
             }
           ]
         },
@@ -47,6 +47,12 @@
               "title": "责编：任成琦 汪灵犀 邮箱：gtbhwb@people.cn - 人民日报",
               "summary": "责编：任成琦 汪灵犀 邮箱：gtbhwb@people.cn 人民日报",
               "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV3BCZjN4NVprSzNvSXMtcFA3ZHJ5cFdLb2hucWRhcHZvSi1vcWhmaXc4Vlk0Vk5UbmRPOHBqWk9tZVZweDFBMVo3S0ZrTG5HT0FTeEVkMkttQV9xUjVVb3BqaVlXUVV0T3dOUnJFTHFuT2pJRy1zUU84NE8tZHpZbWR5Zw?oc=5",
+              "source": "人民日报"
+            },
+            {
+              "title": "视频直播直播简介 - 人民网-福建频道",
+              "summary": "视频直播直播简介 人民网-福建频道",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1manlvanJaX1gzcWhOdHRVUXNab28zZXo4LXl6bmlZdUo0S1NOWThaLTNuamtOdEV0WkctV3d0M19GSnhodjFyb0o2cEdoUkR3NG5NbTQyUmd5VlVJcldCaC0xeUFsNEpHSXc?oc=5",
               "source": "人民日报"
             },
             {
@@ -66,12 +72,6 @@
               "summary": "近千件作品亮相天美 这场展览科技感拉满 人民网",
               "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xV2g5RVlYUUt6YmF1eHUyUHZMWnI5M0RwSk5kbTE0RlBrS2FMUmRUR3NpcE5ENWRsbXAwZUQ5eUQwUmdlOVkwSF8waFM5Yjh6aFJiTERBd0MxckNkbkhtVkE0NVZfdDBYMUE?oc=5",
               "source": "人民日报"
-            },
-            {
-              "title": "云南云龙：绿色能源重点县建设提速加力 - 人民网",
-              "summary": "云南云龙：绿色能源重点县建设提速加力 人民网",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45dURXVXJVa3BvTWVkV0FxTHJndWJ0cjJleThyZXlCV1NaekR4RGZzR25jTnpVOXRySm8yaEJpM2hhTjZqcjBoanRtcHBSdUlhYzFyZWYwVHhjUWZQQjFpYmw5UmRoNnNvWkxHdlQ4V1hEaDhWc1E1NU9n?oc=5",
-              "source": "人民日报"
             }
           ]
         }
@@ -85,9 +85,9 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-              "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-              "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+              "title": "Israeli leadership rivals discuss differences but no more talks planned, reports…",
+              "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+              "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
             {
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Spain heads to polls with far right in sight of power",
+              "title": "Strong turnout as Spain votes with far right close to power",
               "summary": "Spaniards were set to vote on Sunday on whether to hand Socialist Prime Minister Pedro Sanchez, one of ​Europe's last leftist leaders, anoth…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bc340f86940e3bf5eefad1e1503b8&url=https%3a%2f%2fwww.reuters.com%2fworld%2feurope%2fspain-heads-polls-with-far-right-sight-power-2026-11-29%2f&c=5606578710084579868&mkt=en-us",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c4cd13f384ef3b7f9868b0b7bccc7&url=https%3a%2f%2fwww.reuters.com%2fworld%2feurope%2fspain-heads-polls-with-far-right-sight-power-2026-11-29%2f&c=5606578710084579868&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "iPhoneDuo直播中爆屏",
-          "hot_value": "1548311",
-          "link": "https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23"
+          "title": "央行26年来首次大修存贷款利率",
+          "hot_value": "1073792",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A1%8C26%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E5%A4%A7%E4%BF%AE%E5%AD%98%E8%B4%B7%E6%AC%BE%E5%88%A9%E7%8E%87%23"
         },
         {
           "rank": 2,
-          "title": "国考多岗位无人报名",
-          "hot_value": "886871",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D%23"
+          "title": "青稚觉得白小纯不努力",
+          "hot_value": "782071",
+          "link": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E8%A7%89%E5%BE%97%E7%99%BD%E5%B0%8F%E7%BA%AF%E4%B8%8D%E5%8A%AA%E5%8A%9B%23"
         },
         {
           "rank": 3,
-          "title": "来自天宫的礼物即将抵达地球",
-          "hot_value": "835102",
-          "link": "https://s.weibo.com/weibo?q=%23%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83%23"
+          "title": "一起看12月新规",
+          "hot_value": "776562",
+          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%B5%B7%E7%9C%8B12%E6%9C%88%E6%96%B0%E8%A7%84%23"
         },
         {
           "rank": 4,
-          "title": "乘风2027 文吉儿",
-          "hot_value": "831651",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B9%98%E9%A3%8E2027%20%E6%96%87%E5%90%89%E5%84%BF%23"
+          "title": "女子双腿绑21条活蛇过海关被拦",
+          "hot_value": "764648",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E5%8F%8C%E8%85%BF%E7%BB%9121%E6%9D%A1%E6%B4%BB%E8%9B%87%E8%BF%87%E6%B5%B7%E5%85%B3%E8%A2%AB%E6%8B%A6%23"
         },
         {
           "rank": 5,
-          "title": "国考难度",
-          "hot_value": "821201",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6%23"
+          "title": "花2800万元建饮水工程却没水喝",
+          "hot_value": "758807",
+          "link": "https://s.weibo.com/weibo?q=%23%E8%8A%B12800%E4%B8%87%E5%85%83%E5%BB%BA%E9%A5%AE%E6%B0%B4%E5%B7%A5%E7%A8%8B%E5%8D%B4%E6%B2%A1%E6%B0%B4%E5%96%9D%23"
         }
       ]
     }
