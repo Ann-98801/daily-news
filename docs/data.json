@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 07:27:07 (北京时间)",
+  "updated_at": "2026-11-29 14:16:34 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -8,18 +8,6 @@
         {
           "source_name": "新华社",
           "items": [
-            {
-              "title": "新华网_与山盟与水盟与兴安盟 - 新华网",
-              "summary": "新华网_与山盟与水盟与兴安盟 新华网",
-              "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WUklJUm9JaUZhcGdSOWdGTjZOZjJ0WHROUmVSTjJDbG03M19scThmdXNob0J5eUpkZXBXa29lQXVvRnpaSEF5d3NNY2gwR3YtX1pPQQ?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "两名意大利公民在伊朗无人机袭击科威特事件中身亡 - 新华网",
-              "summary": "两名意大利公民在伊朗无人机袭击科威特事件中身亡 新华网",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wcUFaTXJ2WVhBV0JmZXA5QW5qd1hYS2szQUZUYkNvVWlzMjVZU213aEZsbHRBeFNGV0dzbUR5ekdKU2hmS3pqM2JNeF95ZERJNmV0QkNGSUlCTGJuQVZsOGx6RGwtemlzOXZOc0RLbDRLTDZ3b3RDQmk4Z0ctc1U?oc=5",
-              "source": "新华社"
-            },
             {
               "title": "五部门部署家庭友好型工作场所建设 - 新华网",
               "summary": "五部门部署家庭友好型工作场所建设 新华网",
@@ -33,9 +21,21 @@
               "source": "新华社"
             },
             {
+              "title": "直播：第五届赣南脐橙国际博览会开幕式 - 新华网",
+              "summary": "直播：第五届赣南脐橙国际博览会开幕式 新华网",
+              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wUzF1Zzl2eEVWcUd3WlJ1ZTNURUx1ZjNBMGtLMXFkWWM0cm9GSEdPeDRtaDVUamFtRjhsMElKcjlhaklFMUZ6S0VUWUJfM3ZINU9hTGg4NA?oc=5",
+              "source": "新华社"
+            },
+            {
               "title": "新华网_让新闻离你更近 - 新华网",
               "summary": "新华网_让新闻离你更近 新华网",
               "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE5FdWV6S1M3MF9oYnROX0tuQkJLWEhDQmVGUWdYbzAzbjNvd3BRdElPSlVua05Pdw?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "中国共产党第二十届中央领导机构 - 新华网",
+              "summary": "中国共产党第二十届中央领导机构 新华网",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWVTBoZDBPUFlpaGlhTEx0Unh1bktrX3Y5V3E4a3NlUlNxWDJhblp3dnBPRXMxSl9OOTRGckpMT1ZIMWtkVnZLdmhrUnY?oc=5",
               "source": "新华社"
             }
           ]
@@ -56,21 +56,21 @@
               "source": "人民日报"
             },
             {
-              "title": "人民日报图文数据库（1946-2026） - 人民日报",
-              "summary": "人民日报图文数据库（1946-2026） 人民日报",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtaGZXMzNCMVFZMmJOeV9KbXhGeWVqbDlwOW1Wb21MNWtBLW9LYTdHQ19VQ09JLTltc3dDamhUT0lmd0N6MkZtREswbnc4YlpHMjVBUl9OcDcyeVdiM2pnODM0dURzZi1pT1VPcUlqRUVHTmJuTFE?oc=5",
+              "title": "第七届悉尼茶博会举行 吸引众多茶文化爱好者 - 人民网澳新频道",
+              "summary": "第七届悉尼茶博会举行 吸引众多茶文化爱好者 人民网澳新频道",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jQ0x0enVGT3BTRWlMbXBaN0ZpY3kwNlpQTUpLY0JDQ3A4ejJDN2VFbnF6cU1rZzc0ck1pbS1URHVPbEdReDVaLXJiUmlJMFo1N3JjQmVLenVXa0M4M2RUZ1FZempkQVN5WmZjYVhvMks2VzA?oc=5",
               "source": "人民日报"
             },
             {
-              "title": "中国记协举办第200期新闻茶座聚焦亚太合作--传媒 - 人民网",
-              "summary": "中国记协举办第200期新闻茶座聚焦亚太合作--传媒 人民网",
-              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5M2VHakpyR2p6cURGd0N2OXgzN2FCeTQwVjA0aE9xeEt0b0VReGQxRU5KQ2FvQU5TeldrUkVXbl8xN2h4X2VlaHRyVzg0eGRrdUZLMlY5Zkp5RHZoOWxpOUthTi1CUVpQVnJycg?oc=5",
+              "title": "近千件作品亮相天美 这场展览科技感拉满 - 人民网",
+              "summary": "近千件作品亮相天美 这场展览科技感拉满 人民网",
+              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xV2g5RVlYUUt6YmF1eHUyUHZMWnI5M0RwSk5kbTE0RlBrS2FMUmRUR3NpcE5ENWRsbXAwZUQ5eUQwUmdlOVkwSF8waFM5Yjh6aFJiTERBd0MxckNkbkhtVkE0NVZfdDBYMUE?oc=5",
               "source": "人民日报"
             },
             {
-              "title": "专利导航赋能创新 天津新材料产业找准发展新赛道 - 人民网",
-              "summary": "专利导航赋能创新 天津新材料产业找准发展新赛道 人民网",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yVWpaSjZBSDlpMThWWG5ob016dXR3bW85cDlXaHdENHFrMEhpYzRxa28zYjRPVEMtX3NUQUNmdTVRU0d2clpQbmdQRFhfU2Zab0RmZGVWTUV2NW5ic3pUdXN1MEtvYjQyT1E?oc=5",
+              "title": "云南云龙：绿色能源重点县建设提速加力 - 人民网",
+              "summary": "云南云龙：绿色能源重点县建设提速加力 人民网",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45dURXVXJVa3BvTWVkV0FxTHJndWJ0cjJleThyZXlCV1NaekR4RGZzR25jTnpVOXRySm8yaEJpM2hhTjZqcjBoanRtcHBSdUlhYzFyZWYwVHhjUWZQQjFpYmw5UmRoNnNvWkxHdlQ4V1hEaDhWc1E1NU9n?oc=5",
               "source": "人民日报"
             }
           ]
@@ -85,15 +85,15 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "Argentina's bid to stop Falklands oil drilling rejected",
-              "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its clai…",
-              "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+              "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+              "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+              "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
             {
-              "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-              "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-              "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+              "title": "'They just kept killing': Ex-president's murder trial to re-open memories of vio…",
+              "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+              "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             }
           ]
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Ruling party makes gains in Taiwan local elections watched by China",
-              "summary": "Taiwan's voters were choosing mayors and county chiefs ​on Saturday in an election that will gauge party support ahead of the island's 2028…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b634a2cfb439cb01f30c3bdd2fb33&url=https%3a%2f%2fwww.reuters.com%2fworld%2fchina%2ftaiwan-votes-key-local-elections-china-looks-2026-11-28%2f&c=9148782700311636366&mkt=en-us",
+              "title": "Spain heads to polls with far right in sight of power",
+              "summary": "Spaniards were set to vote on Sunday on whether to hand Socialist Prime Minister Pedro Sanchez, one of ​Europe's last leftist leaders, anoth…",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bc340f86940e3bf5eefad1e1503b8&url=https%3a%2f%2fwww.reuters.com%2fworld%2feurope%2fspain-heads-polls-with-far-right-sight-power-2026-11-29%2f&c=5606578710084579868&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "司机送还遗失手机收100元乘客报警",
-          "hot_value": "813096",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E9%81%97%E5%A4%B1%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%E4%B9%98%E5%AE%A2%E6%8A%A5%E8%AD%A6%23"
+          "title": "iPhoneDuo直播中爆屏",
+          "hot_value": "1548311",
+          "link": "https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23"
         },
         {
           "rank": 2,
-          "title": "户籍工作人员把刘招男改成刘照嫣",
-          "hot_value": "596162",
-          "link": "https://s.weibo.com/weibo?q=%23%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3%23"
+          "title": "国考多岗位无人报名",
+          "hot_value": "886871",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D%23"
         },
         {
           "rank": 3,
-          "title": "冰雪旅游全域升温燃动冬日文旅",
-          "hot_value": "461049",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%86%B0%E9%9B%AA%E6%97%85%E6%B8%B8%E5%85%A8%E5%9F%9F%E5%8D%87%E6%B8%A9%E7%87%83%E5%8A%A8%E5%86%AC%E6%97%A5%E6%96%87%E6%97%85%23"
+          "title": "来自天宫的礼物即将抵达地球",
+          "hot_value": "835102",
+          "link": "https://s.weibo.com/weibo?q=%23%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83%23"
         },
         {
           "rank": 4,
-          "title": "霍启山娜然宣布恋情",
-          "hot_value": "336016",
-          "link": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E5%AE%A3%E5%B8%83%E6%81%8B%E6%83%85%23"
+          "title": "乘风2027 文吉儿",
+          "hot_value": "831651",
+          "link": "https://s.weibo.com/weibo?q=%23%E4%B9%98%E9%A3%8E2027%20%E6%96%87%E5%90%89%E5%84%BF%23"
         },
         {
           "rank": 5,
-          "title": "宇树机器人杀进美国达人秀总决赛",
-          "hot_value": "118251",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B%23"
+          "title": "国考难度",
+          "hot_value": "821201",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6%23"
         }
       ]
     }
