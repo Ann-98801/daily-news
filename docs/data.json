@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 06:38:09 (北京时间)",
+  "updated_at": "2026-11-30 11:59:41 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -8,18 +8,6 @@
         {
           "source_name": "新华社",
           "items": [
-            {
-              "title": "新华网_让新闻离你更近 - 新华网",
-              "summary": "新华网_让新闻离你更近 新华网",
-              "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE5FdWV6S1M3MF9oYnROX0tuQkJLWEhDQmVGUWdYbzAzbjNvd3BRdElPSlVua05Pdw?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "中国共产党第二十届中央领导机构 - 新华网",
-              "summary": "中国共产党第二十届中央领导机构 新华网",
-              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWVTBoZDBPUFlpaGlhTEx0Unh1bktrX3Y5V3E4a3NlUlNxWDJhblp3dnBPRXMxSl9OOTRGckpMT1ZIMWtkVnZLdmhrUnY?oc=5",
-              "source": "新华社"
-            },
             {
               "title": "一箭四星 长征六号丙遥三运载火箭发射成功 - 新华网",
               "summary": "一箭四星 长征六号丙遥三运载火箭发射成功 新华网",
@@ -37,6 +25,18 @@
               "summary": "新华网_与山盟与水盟与兴安盟 新华网",
               "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WUklJUm9JaUZhcGdSOWdGTjZOZjJ0WHROUmVSTjJDbG03M19scThmdXNob0J5eUpkZXBXa29lQXVvRnpaSEF5d3NNY2gwR3YtX1pPQQ?oc=5",
               "source": "新华社"
+            },
+            {
+              "title": "新华网_让新闻离你更近 - 新华网",
+              "summary": "新华网_让新闻离你更近 新华网",
+              "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE5FdWV6S1M3MF9oYnROX0tuQkJLWEhDQmVGUWdYbzAzbjNvd3BRdElPSlVua05Pdw?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "中国共产党第二十届中央领导机构 - 新华网",
+              "summary": "中国共产党第二十届中央领导机构 新华网",
+              "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWVTBoZDBPUFlpaGlhTEx0Unh1bktrX3Y5V3E4a3NlUlNxWDJhblp3dnBPRXMxSl9OOTRGckpMT1ZIMWtkVnZLdmhrUnY?oc=5",
+              "source": "新华社"
             }
           ]
         },
@@ -50,9 +50,15 @@
               "source": "人民日报"
             },
             {
-              "title": "视频直播直播简介 - 人民网-福建频道",
-              "summary": "视频直播直播简介 人民网-福建频道",
-              "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1manlvanJaX1gzcWhOdHRVUXNab28zZXo4LXl6bmlZdUo0S1NOWThaLTNuamtOdEV0WkctV3d0M19GSnhodjFyb0o2cEdoUkR3NG5NbTQyUmd5VlVJcldCaC0xeUFsNEpHSXc?oc=5",
+              "title": "早题巷 - 人民网-福建频道",
+              "summary": "早题巷 人民网-福建频道",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nb1hxRjJUUFIyT3Rhb3dLZGRNZGFrYWR3Z3VERWhlb1VxNVE3am9KXzNTOXBtdVU2a3U0bENnYkt5a3RWaW43dTJEbE5HZ2xMalJUWUI3Wk5XTGozS1VjZk1oQWRBYjJOaFZ2WGFuWQ?oc=5",
+              "source": "人民日报"
+            },
+            {
+              "title": "福建 海丝起点再出发 - 人民网-福建频道",
+              "summary": "福建 海丝起点再出发 人民网-福建频道",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wSDdNMHJydFM0MEl2czZzalJOVkZseElpN1hDMTVPbEk5dFZENVcyTmlqbkNJNTFZNkwxYWpQd2Fxa21Ucmk5amh5UWRQa3l5ZFNpUGpWX1ZEbnJuSDdGZ09HZHVRdUswVHdxNERaUQ?oc=5",
               "source": "人民日报"
             },
             {
@@ -65,12 +71,6 @@
               "title": "人民日报图文数据库（1946-2026） - 人民日报",
               "summary": "人民日报图文数据库（1946-2026） 人民日报",
               "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtMlhmZ2FQTFJaaFRteUx2YVM1c2Q2SzR2dHdWV0tHcm1yUE1pd0pCSzh4VVJQY3VySlpNbnhPUnBWeGFlamFUal92cm5JLVFEbHZHVEw5X0o2RTEtMTd5Q1ZTaHhtNUw4Q1poUzgxUm9jRDV6QVE?oc=5",
-              "source": "人民日报"
-            },
-            {
-              "title": "第七届悉尼茶博会举行 吸引众多茶文化爱好者 - 人民网澳新频道",
-              "summary": "第七届悉尼茶博会举行 吸引众多茶文化爱好者 人民网澳新频道",
-              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jQ0x0enVGT3BTRWlMbXBaN0ZpY3kwNlpQTUpLY0JDQ3A4ejJDN2VFbnF6cU1rZzc0ck1pbS1URHVPbEdReDVaLXJiUmlJMFo1N3JjQmVLenVXa0M4M2RUZ1FZempkQVN5WmZjYVhvMks2VzA?oc=5",
               "source": "人民日报"
             }
           ]
@@ -85,15 +85,15 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "Israeli leadership rivals discuss differences but no more talks planned, reports…",
-              "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-              "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+              "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+              "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+              "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
             {
-              "title": "'They just kept killing': Ex-president's murder trial to re-open memories of vio…",
-              "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-              "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+              "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+              "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+              "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             }
           ]
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Spain's PP set to win most seats, may bring far right into government for first…",
+              "title": "Spain's conservatives win election, expected to rule with far right",
               "summary": "Spaniards were set to vote on Sunday on whether to hand Socialist Prime Minister Pedro Sanchez, one of ​Europe's last leftist leaders, anoth…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca9502c8d45659c5cccad060b44d3&url=https%3a%2f%2fwww.reuters.com%2fworld%2feurope%2fspain-heads-polls-with-far-right-sight-power-2026-11-29%2f&c=5606578710084579868&mkt=en-us",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cf4accb4f4d0e90228e454223b9ce&url=https%3a%2f%2fwww.reuters.com%2fworld%2feurope%2fspain-heads-polls-with-far-right-sight-power-2026-11-29%2f&c=5606578710084579868&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "中国男篮vs黎巴嫩男篮",
-          "hot_value": "571977",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AEvs%E9%BB%8E%E5%B7%B4%E5%AB%A9%E7%94%B7%E7%AF%AE%23"
+          "title": "05后女大学生反向代购月入6万多",
+          "hot_value": "1158245",
+          "link": "https://s.weibo.com/weibo?q=%2305%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A%23"
         },
         {
           "rank": 2,
-          "title": "神23回地球",
-          "hot_value": "532024",
-          "link": "https://s.weibo.com/weibo?q=%23%E7%A5%9E23%E5%9B%9E%E5%9C%B0%E7%90%83%23"
+          "title": "小米海信海尔回应电视仍有开机广告",
+          "hot_value": "855239",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E6%B5%B7%E4%BF%A1%E6%B5%B7%E5%B0%94%E5%9B%9E%E5%BA%94%E7%94%B5%E8%A7%86%E4%BB%8D%E6%9C%89%E5%BC%80%E6%9C%BA%E5%B9%BF%E5%91%8A%23"
         },
         {
           "rank": 3,
-          "title": "服务消费上新解锁美好生活新体验",
-          "hot_value": "462860",
-          "link": "https://s.weibo.com/weibo?q=%23%E6%9C%8D%E5%8A%A1%E6%B6%88%E8%B4%B9%E4%B8%8A%E6%96%B0%E8%A7%A3%E9%94%81%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB%E6%96%B0%E4%BD%93%E9%AA%8C%23"
+          "title": "神舟二十三号返回全记录",
+          "hot_value": "679513",
+          "link": "https://s.weibo.com/weibo?q=%23%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95%23"
         },
         {
           "rank": 4,
-          "title": "厉娜和何洁谁在说谎",
-          "hot_value": "417398",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%E5%92%8C%E4%BD%95%E6%B4%81%E8%B0%81%E5%9C%A8%E8%AF%B4%E8%B0%8E%23"
+          "title": "伊能静 我谁也不站",
+          "hot_value": "678072",
+          "link": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E8%83%BD%E9%9D%99%20%E6%88%91%E8%B0%81%E4%B9%9F%E4%B8%8D%E7%AB%99%23"
         },
         {
           "rank": 5,
-          "title": "李在明登山鞋底开裂脱落画面",
-          "hot_value": "194877",
-          "link": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%9C%A8%E6%98%8E%E7%99%BB%E5%B1%B1%E9%9E%8B%E5%BA%95%E5%BC%80%E8%A3%82%E8%84%B1%E8%90%BD%E7%94%BB%E9%9D%A2%23"
+          "title": "建议大家要多交低熵体朋友",
+          "hot_value": "632346",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B%23"
         }
       ]
     }
