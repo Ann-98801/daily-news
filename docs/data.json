@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 11:02:09 (北京时间)",
+  "updated_at": "2026-12-06 19:41:04 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -15,12 +15,6 @@
               "source": "新华社"
             },
             {
-              "title": "物业和居民合力扑灭电动自行车火灾 - 新华网",
-              "summary": "物业和居民合力扑灭电动自行车火灾 新华网",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zd2pGTXl1WGgyREZtWklXcXhVTGNPYUhyZmtJN3ZnNXZyNUFvUlJ1SkkxOHFpM0l2UkFoOXU0S05Ed2RLVDd0cm85NnRrNXRkWDg2OGNla0xHd2ZSSm95akMxVVp6SG9xQ0UybF9ZVUlOQk9ZX1lSUUUtbjJ0dw?oc=5",
-              "source": "新华社"
-            },
-            {
               "title": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换 - 新华网",
               "summary": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换 新华网",
               "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGV3cy1rMWZsZnlnX1BPUjVncFVzT0h2MHJEM2IySDFvUFRreC1UVTZ1aVk1eVVrbUJ4bWplNFNMZ2lnVGNvOGRkaldKWU1tN1RvUF9aS0VxSW9tRnBFMG80ZGVKY2lEM3dtNGl5ZXkxT0hzaFBXUlEzY0xXci1GUlM1cw?oc=5",
@@ -33,9 +27,15 @@
               "source": "新华社"
             },
             {
-              "title": "车祸现场，哭闹不止的小宝宝被消防员稳稳抱在怀中。这一幕好暖！ - 新华网",
-              "summary": "车祸现场，哭闹不止的小宝宝被消防员稳稳抱在怀中。这一幕好暖！ 新华网",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sRXdFc3dSSjdYVTJ0enhhR0JuNWllbkE4N1B1UTlyaFZtSFUzenFUaWhhMDhjcEs3T2NNeDJzZms5Uk9qZVZQWXNtNmoyNzQza1BfeE1TZmlyeERqV1ZPdnZIU0RTTVFTWjJxQ213YWVWbXV5bXNjUW92TGZrQQ?oc=5",
+              "title": "新华社消息丨我国海上风电装机容量突破5000万千瓦 - 新华网",
+              "summary": "新华社消息丨我国海上风电装机容量突破5000万千瓦 新华网",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mdURLQzlrdU82S0lyMFVYdmZGbE1LZjJBb3RSZkl3Rl9WMWFGX044S2ZUaU94dFEwUHJPdHhNUzAyZEprOHBaSDVfZEN4Q253bnVZNnNYakxrMXlEWlUxX29meE1Pd0lMbEVzTUV4Nkw1czNNLVpR?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "产业兴观丨6G离我们还有多远 - 新华网",
+              "summary": "产业兴观丨6G离我们还有多远 新华网",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuNU91bHRBUXptMVVpYnotMmxGQW5lWE1GRVhjblVrVUt0TWV6WnI2U3NzTlc1T0loU0RwVUZzUWt0TTNBTllTYjU3dGRpTjR6Q1ZDVzQtanFOelBZUlkxQ0xDZ2hIanpKYUY0b2EyTnQzYTVBalhJ?oc=5",
               "source": "新华社"
             }
           ]
@@ -85,15 +85,15 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "US military executes Fort Hood attacker by firing squad",
-              "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-              "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+              "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+              "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+              "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
             {
-              "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-              "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-              "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+              "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+              "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+              "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             }
           ]
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
-              "summary": "The US Army prepared on Saturday for a firing squad execution of Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14d030959c492ea2c29c677e24dba0&url=https%3a%2f%2fwww.reuters.com%2fworld%2fus%2fus-army-prepares-execute-fort-hood-shooter-nidal-hasan-2026-12-05%2f&c=897814963348182694&mkt=en-us",
+              "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+              "summary": "US lawmakers on Friday released a transcript of Nvidia CEO Jensen Huang's testimony earlier in the week to two House of ​Representatives com…",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1549cfb20d41e3865ab32ae2940cf9&url=https%3a%2f%2fwww.reuters.com%2fworld%2fus%2fus-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05%2f&c=17967586340027918847&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "马航MH370今日重启搜寻",
-          "hot_value": "1148995",
-          "link": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E8%88%AAMH370%E4%BB%8A%E6%97%A5%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB%23"
+          "title": "纽约华人社区已为梁杰才募集300万元",
+          "hot_value": "1082025",
+          "link": "https://s.weibo.com/weibo?q=%23%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E7%A4%BE%E5%8C%BA%E5%B7%B2%E4%B8%BA%E6%A2%81%E6%9D%B0%E6%89%8D%E5%8B%9F%E9%9B%86300%E4%B8%87%E5%85%83%23"
         },
         {
           "rank": 2,
-          "title": "近期多位成功学大师集体坍塌",
-          "hot_value": "852545",
-          "link": "https://s.weibo.com/weibo?q=%23%E8%BF%91%E6%9C%9F%E5%A4%9A%E4%BD%8D%E6%88%90%E5%8A%9F%E5%AD%A6%E5%A4%A7%E5%B8%88%E9%9B%86%E4%BD%93%E5%9D%8D%E5%A1%8C%23"
+          "title": "美联储将公布利率决议",
+          "hot_value": "1080108",
+          "link": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E8%81%94%E5%82%A8%E5%B0%86%E5%85%AC%E5%B8%83%E5%88%A9%E7%8E%87%E5%86%B3%E8%AE%AE%23"
         },
         {
           "rank": 3,
-          "title": "中国深空探测新突破",
-          "hot_value": "844272",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E6%B7%B1%E7%A9%BA%E6%8E%A2%E6%B5%8B%E6%96%B0%E7%AA%81%E7%A0%B4%23"
+          "title": "中国展示月壤全家福",
+          "hot_value": "1076230",
+          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E5%B1%95%E7%A4%BA%E6%9C%88%E5%A3%A4%E5%85%A8%E5%AE%B6%E7%A6%8F%23"
         },
         {
           "rank": 4,
-          "title": "享把快乐带回家",
-          "hot_value": "843447",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%BA%AB%E6%8A%8A%E5%BF%AB%E4%B9%90%E5%B8%A6%E5%9B%9E%E5%AE%B6%23"
+          "title": "法拉第未来被纳斯达克通知退市",
+          "hot_value": "1072171",
+          "link": "https://s.weibo.com/weibo?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E8%A2%AB%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E9%80%9A%E7%9F%A5%E9%80%80%E5%B8%82%23"
         },
         {
           "rank": 5,
-          "title": "张凌赫跑过去和田曦薇合影",
-          "hot_value": "839114",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%91%E8%BF%87%E5%8E%BB%E5%92%8C%E7%94%B0%E6%9B%A6%E8%96%87%E5%90%88%E5%BD%B1%23"
+          "title": "混团决赛国乒阵容悬念",
+          "hot_value": "1067628",
+          "link": "https://s.weibo.com/weibo?q=%23%E6%B7%B7%E5%9B%A2%E5%86%B3%E8%B5%9B%E5%9B%BD%E4%B9%92%E9%98%B5%E5%AE%B9%E6%82%AC%E5%BF%B5%23"
         }
       ]
     }
