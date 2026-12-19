@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 09:56:06 (北京时间)",
+  "updated_at": "2026-12-19 15:34:15 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -9,9 +9,21 @@
           "source_name": "新华社",
           "items": [
             {
+              "title": "新华网 2026-12-11 - 新华网",
+              "summary": "新华网 2026-12-11 新华网",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6SDJjM3pNblRRd2VDbFUzLUxRN1BwZG1ETWhhYkNpdHZtR1pUS2tQa292WWdoN2Y2amx4Vm9sUlFNTGhteXlTRUJZUktoTjhrbDYwc1ZDeUltQQ?oc=5",
+              "source": "新华社"
+            },
+            {
               "title": "新华网_让新闻离你更近 - 新华网",
               "summary": "新华网_让新闻离你更近 新华网",
               "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE5FdWV6S1M3MF9oYnROX0tuQkJLWEhDQmVGUWdYbzAzbjNvd3BRdElPSlVua05Pdw?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "缅甸仰光发生地震 - 新华网",
+              "summary": "缅甸仰光发生地震 新华网",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yektqZF9kSmVFVzdGb1RkcEZCRWd5TGxSODJZUXJqenpaY0tiRE5KcjhmaC04S2YyREdnUkRzY2x2UHZwTEdmLU84NHZCTHl2MHJ5VDc2YUQ1bXZaeEZWNm5QbHNGQXBDODN5a2VHaVd4LUlaVzBhWkpFall0RlE?oc=5",
               "source": "新华社"
             },
             {
@@ -21,21 +33,9 @@
               "source": "新华社"
             },
             {
-              "title": "国务院任免国家工作人员 - 新华网",
-              "summary": "国务院任免国家工作人员 新华网",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TeE8yQktiMy1OTWlUamZ5Rm10X1VmeW9SeklWUVJwR3hpSHRVMzl1dENTemF2WUJRR3hGa2tNLXg0SS15V09ORkhqZ002ZlpUcmU2b1gzY2VURDBrQVpobVc2Z3NKWlc5LWJ0VkM5NEsweEV6RXQ4?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "菲律宾副总统莎拉被弹劾 - 新华网",
-              "summary": "菲律宾副总统莎拉被弹劾 新华网",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EY1J1dlpGLV9yMGJxZzBwYW1WS1l4c005QW5rb3dIM05nbGc3YjFzX3dpMlBvMUNOc3RrMlozVWVWa0FHVFBiZkxJQ19JQ3VOOXJrUUNJdXJFU1pzel80bF9Fa2VTaHg5aGVCLXZhbU83SlBOMk83WEZYZEJtQlE?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "美国外教丹尼斯的中国情缘 - 新华网",
-              "summary": "美国外教丹尼斯的中国情缘 新华网",
-              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pcDdiV2FJcjI3djVXNHdJeUJZNnJhRHlOVWQtNjM4UmVpQjR0bTdINmtnbjR6OTVWRGpCUlpwcTVKWjI0SS1IRXQwZjlOdkJUZEVmMjJFNVdmQm1PSl9rWjhTVFRWVXRZQVpxTkJIVE5BX3BvQWhj?oc=5",
+              "title": "厄瓜多尔强降雨导致11人死亡 - 新华网",
+              "summary": "厄瓜多尔强降雨导致11人死亡 新华网",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lU2ZXc2ZLQ01uM09VQ3dZT0xpanYxb0VzRzBla3dHWW5mYnhlLVgwV2U2ZEpHdm9HSTNvbFNOQjNrcWN2S1pxYzlKbWEzTVBUOGJlTnp5RE45VEZCdFVFZkh6eDFqMGJ2TzY4Tmw1NEVxUGRhNzFGMWNYRTU2OGs?oc=5",
               "source": "新华社"
             }
           ]
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-              "summary": "Luigi Mangione is due to be ​sentenced in federal court on Friday and could be sent to prison for life for stalking and fatally ‌shooting a…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e435a47a47ebbd16d7cfdb691a7d&url=https%3a%2f%2fwww.reuters.com%2flegal%2fgovernment%2fmangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18%2f&c=16082263504057915207&mkt=en-us",
+              "title": "Republican youth summit spotlights affordability frustrations",
+              "summary": "Thousands of Republicans gathered in Phoenix on Thursday for a major conservative conference offering an early glimpse of the party's effort…",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b263376be4d49d1aa6269b5634bbb95&url=https%3a%2f%2fwww.reuters.com%2fvideo%2fwatch%2fidRW664319122026RP1%2f&c=5080554192410701176&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "尊界V800调查结果公布",
-          "hot_value": "13056206",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83%23"
+          "title": "沙丘3宣布中国首映礼取消",
+          "hot_value": "1315834",
+          "link": "https://s.weibo.com/weibo?q=%23%E6%B2%99%E4%B8%983%E5%AE%A3%E5%B8%83%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%98%A0%E7%A4%BC%E5%8F%96%E6%B6%88%23"
         },
         {
           "rank": 2,
-          "title": "世界第一例试管婴儿怎么样了",
-          "hot_value": "2159860",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86%23"
+          "title": "3元的差评拖垮60万的小店",
+          "hot_value": "1044053",
+          "link": "https://s.weibo.com/weibo?q=%233%E5%85%83%E7%9A%84%E5%B7%AE%E8%AF%84%E6%8B%96%E5%9E%AE60%E4%B8%87%E7%9A%84%E5%B0%8F%E5%BA%97%23"
         },
         {
           "rank": 3,
-          "title": "2027年三农工作怎么干",
-          "hot_value": "1706665",
-          "link": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2%23"
+          "title": "农业强链激发乡村新活力",
+          "hot_value": "703221",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%86%9C%E4%B8%9A%E5%BC%BA%E9%93%BE%E6%BF%80%E5%8F%91%E4%B9%A1%E6%9D%91%E6%96%B0%E6%B4%BB%E5%8A%9B%23"
         },
         {
           "rank": 4,
-          "title": "尊界V800召回",
-          "hot_value": "1138847",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E5%8F%AC%E5%9B%9E%23"
+          "title": "动画神乐钵全新视觉图公开",
+          "hot_value": "674697",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%8A%A8%E7%94%BB%E7%A5%9E%E4%B9%90%E9%92%B5%E5%85%A8%E6%96%B0%E8%A7%86%E8%A7%89%E5%9B%BE%E5%85%AC%E5%BC%80%23"
         },
         {
           "rank": 5,
-          "title": "考研",
-          "hot_value": "680682",
-          "link": "https://s.weibo.com/weibo?q=%23%E8%80%83%E7%A0%94%23"
+          "title": "刘德华公开结婚日期",
+          "hot_value": "674697",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%88%98%E5%BE%B7%E5%8D%8E%E5%85%AC%E5%BC%80%E7%BB%93%E5%A9%9A%E6%97%A5%E6%9C%9F%23"
         }
       ]
     }
