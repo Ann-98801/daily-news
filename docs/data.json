@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 06:39:49 (北京时间)",
+  "updated_at": "2026-12-19 09:56:06 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -12,12 +12,6 @@
               "title": "新华网_让新闻离你更近 - 新华网",
               "summary": "新华网_让新闻离你更近 新华网",
               "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE5FdWV6S1M3MF9oYnROX0tuQkJLWEhDQmVGUWdYbzAzbjNvd3BRdElPSlVua05Pdw?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "中国民航局回应：充电宝上飞机新规将留合理过渡期 - 新华网",
-              "summary": "中国民航局回应：充电宝上飞机新规将留合理过渡期 新华网",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUZSMzZCT2praGttWmVncF9qQVVLU0ZrcHFzQXFMaFM1OWhBaFJJT0JXTDB4LXg3aTZ1OE5GVnVyWk1BMGhPdlhBeE9TdENkLS1oSVdqOVJrbzkzdDQ4bl9zVE01OVlEOGk3T3hRaGdlZG96eTZpWFBiMFBxNVM2R0Q1SQ?oc=5",
               "source": "新华社"
             },
             {
@@ -37,6 +31,12 @@
               "summary": "菲律宾副总统莎拉被弹劾 新华网",
               "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EY1J1dlpGLV9yMGJxZzBwYW1WS1l4c005QW5rb3dIM05nbGc3YjFzX3dpMlBvMUNOc3RrMlozVWVWa0FHVFBiZkxJQ19JQ3VOOXJrUUNJdXJFU1pzel80bF9Fa2VTaHg5aGVCLXZhbU83SlBOMk83WEZYZEJtQlE?oc=5",
               "source": "新华社"
+            },
+            {
+              "title": "美国外教丹尼斯的中国情缘 - 新华网",
+              "summary": "美国外教丹尼斯的中国情缘 新华网",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pcDdiV2FJcjI3djVXNHdJeUJZNnJhRHlOVWQtNjM4UmVpQjR0bTdINmtnbjR6OTVWRGpCUlpwcTVKWjI0SS1IRXQwZjlOdkJUZEVmMjJFNVdmQm1PSl9rWjhTVFRWVXRZQVpxTkJIVE5BX3BvQWhj?oc=5",
+              "source": "新华社"
             }
           ]
         },
@@ -47,6 +47,12 @@
               "title": "智能多跑路群众少跑腿 黑龙江深化“人工智能+”政务应用 - 黑龙江人民网",
               "summary": "智能多跑路群众少跑腿 黑龙江深化“人工智能+”政务应用 黑龙江人民网",
               "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjeHlEdjhhbzgtdWM1REpMQm5yRFllNENjM051T0lvTEFUQVZSOHFtcWxkVUl6S05lQmVKdllQaS12VVZ4T1l3YzFTOGJabDAtaDZHeXBPWGx2MENRMEVyaDJZTlczZVd1ZzNj?oc=5",
+              "source": "人民日报"
+            },
+            {
+              "title": "院士讲科普 - 人民网",
+              "summary": "院士讲科普 人民网",
+              "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OdUpTWS1qUDdTUlBHS05WSTA3bkd1REFNMUJyNGw4NlowT3MwTHY5UEhRb085X18taVZaMk1odE5qUlM5cEZDcDh4MGxkaEZzM2J6cnNHZ3YzaW9XbVdudDB6cmU?oc=5",
               "source": "人民日报"
             },
             {
@@ -66,12 +72,6 @@
               "summary": "“2027年值得中国消费者期待的韩国品牌奖”有奖问卷调查启动 人民网韩国频道",
               "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmNm9uWHoyQ3NWd1N6UmplcTFCRm5neE1UalBkWjdvRjFOd1I2QWtZdW1TUnM3ejRLX29kbno0cE5WQVJtYjlfVkN0ZFJBOGFuVm5JTGpNZll0Wmo0ZmxPME9INGZ6Mi14b21TSWpR?oc=5",
               "source": "人民日报"
-            },
-            {
-              "title": "江苏常州： 首列光伏板集装箱专列发运 - 人民图片",
-              "summary": "江苏常州： 首列光伏板集装箱专列发运 人民图片",
-              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lZ2R0Wkw5d25wZktXZjdzQUNaMHlZSkNwTjNTNnBZYm4yMlF5YzdYZktkZFBiRDltMnNpQ0xPWllhMU85X3VMbUc3ajdlZmpaWW91ajJaMFhhNUc5TXc?oc=5",
-              "source": "人民日报"
             }
           ]
         }
@@ -85,15 +85,15 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-              "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-              "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+              "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare…",
+              "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+              "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
             {
-              "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC m…",
-              "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd nev…",
-              "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+              "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+              "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader…",
+              "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             }
           ]
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Detroit string quartet closes Davos Today",
-              "summary": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO Luigi Mangione was sentenced for stalking and fatally shooti…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25b634cda6421db4cc73b42853af00&url=https%3a%2f%2fwww.reuters.com%2fvideo%2fwatch%2fidRCV0068BY%2f&c=14406261806111664883&mkt=en-us",
+              "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+              "summary": "Luigi Mangione is due to be ​sentenced in federal court on Friday and could be sent to prison for life for stalking and fatally ‌shooting a…",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25e435a47a47ebbd16d7cfdb691a7d&url=https%3a%2f%2fwww.reuters.com%2flegal%2fgovernment%2fmangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18%2f&c=16082263504057915207&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "QQ音乐2026年度单曲播放量TOP50",
-          "hot_value": "472104",
-          "link": "https://s.weibo.com/weibo?q=%23QQ%E9%9F%B3%E4%B9%902026%E5%B9%B4%E5%BA%A6%E5%8D%95%E6%9B%B2%E6%92%AD%E6%94%BE%E9%87%8FTOP50%23"
+          "title": "尊界V800调查结果公布",
+          "hot_value": "13056206",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83%23"
         },
         {
           "rank": 2,
-          "title": "章莹颖遇害近10年连头发都找不到",
-          "hot_value": "348126",
-          "link": "https://s.weibo.com/weibo?q=%23%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B3%E8%BF%9110%E5%B9%B4%E8%BF%9E%E5%A4%B4%E5%8F%91%E9%83%BD%E6%89%BE%E4%B8%8D%E5%88%B0%23"
+          "title": "世界第一例试管婴儿怎么样了",
+          "hot_value": "2159860",
+          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86%23"
         },
         {
           "rank": 3,
           "title": "2027年三农工作怎么干",
-          "hot_value": "279729",
+          "hot_value": "1706665",
           "link": "https://s.weibo.com/weibo?q=%232027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2%23"
         },
         {
           "rank": 4,
-          "title": "2026蔚来日全新ET5T正式发布",
-          "hot_value": "156039",
-          "link": "https://s.weibo.com/weibo?q=%232026%E8%94%9A%E6%9D%A5%E6%97%A5%E5%85%A8%E6%96%B0ET5T%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%23"
+          "title": "尊界V800召回",
+          "hot_value": "1138847",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%B0%8A%E7%95%8CV800%E5%8F%AC%E5%9B%9E%23"
         },
         {
           "rank": 5,
-          "title": "在外裤里穿宽松的裤子才会暖和",
-          "hot_value": "107936",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E5%A4%96%E8%A3%A4%E9%87%8C%E7%A9%BF%E5%AE%BD%E6%9D%BE%E7%9A%84%E8%A3%A4%E5%AD%90%E6%89%8D%E4%BC%9A%E6%9A%96%E5%92%8C%23"
+          "title": "考研",
+          "hot_value": "680682",
+          "link": "https://s.weibo.com/weibo?q=%23%E8%80%83%E7%A0%94%23"
         }
       ]
     }
