@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 01:07:09 (北京时间)",
+  "updated_at": "2026-12-26 06:34:27 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -7,7 +7,38 @@
       "sources": [
         {
           "source_name": "新华社",
-          "items": []
+          "items": [
+            {
+              "title": "特朗普称将在几周内决定是否对古巴采取军事行动 - 新华网",
+              "summary": "特朗普称将在几周内决定是否对古巴采取军事行动 新华网",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUndhNVpPeGY4eWtVZEllOUVZZjh4TmRWMXR6ZmVZVERJRHJZQjFSN0NQVlpZUkFvRVk3dkxqeXdMLXdZcHdxUHhlc3pQRnJxRU1wc0p1QjAtTkk3bmh4WkR0QWM0Tmg3dzNDUkM0VVVMa29lZ3RfUzRfRzJ3bXc?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "乌克兰提议“不间断”节日停火 俄方称未讨论该安排 - 新华网",
+              "summary": "乌克兰提议“不间断”节日停火 俄方称未讨论该安排 新华网",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9INVAwRXp5Wl9UdG41WEJoX0o3Sl9SOVZGMUYzdWJHbUpJVnRNVmRpR2V6RkJHaV9NY1N1bzNmOXEybUtRaGtmeWRZTkQ4OXRlNFNPbzZ2Z1hHR01XSzJDYmtRTUhhQ2lxZ0hMVFNxVFp3SFRfQUo4WWZLMDFBblk?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "巴基斯坦总理下令对自杀式爆炸袭击展开调查 - 新华网",
+              "summary": "巴基斯坦总理下令对自杀式爆炸袭击展开调查 新华网",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3YUhkQ3pET3B0d0NpN3JaTVlZTFdscDQzWHV5UkZVMFNZTGNqS0NPQWVEc1JERWxCcFlJcE01ZGc5cTlZNmdzdXdXR2VqWGxndk56M2F5WFJSMlc5Nmp4QldDeDFMNFJkNFlBTktoOWxlbG1PRkJqNTg1SXo1WjQ?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "石谋军同志任黑龙江省委副书记、省政府党组书记 - 新华网",
+              "summary": "石谋军同志任黑龙江省委副书记、省政府党组书记 新华网",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ1NBd1dTR0daX2xKcGVaR1JGZUtxc3lHaGtQdFpONGhMZ1pUU0E2S1Rjd1JVMTVxQVZqckVRbXQyT0lWMVJKVVplX2R1MVo1SzBpeXpxSF9qRmxtZGRQaEhrSEIwOVVnNVhBMGNNcTFvVW1SUzlSSGdsVmUyVlkwdTNYSQ?oc=5",
+              "source": "新华社"
+            },
+            {
+              "title": "伊朗革命卫队称两艘油轮在霍尔木兹海峡触雷爆炸 - 新华网",
+              "summary": "伊朗革命卫队称两艘油轮在霍尔木兹海峡触雷爆炸 新华网",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FakpSV0xITE12MVFELXFMQUR5TE1jNjlGc045N291RjRiNWlrOE54Ym1XbmtiYkZDMGVUZG40cTBxa0puVlFubGVLMWhXNzJCWEpVdFJzd0p6SlhYZ1MwM0QtUWdNRVlteEszSHFVTWR3aEw4al9ib2MwNHJVc1U?oc=5",
+              "source": "新华社"
+            }
+          ]
         },
         {
           "source_name": "人民日报",
@@ -19,15 +50,15 @@
               "source": "人民日报"
             },
             {
-              "title": "责编：王 平 张 盼 邮箱：gtbhwb@people.cn - 人民日报",
-              "summary": "责编：王 平 张 盼 邮箱：gtbhwb@people.cn 人民日报",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcDV3N0hXWjhlVFhWdTBMYTZaNXZUUndOZ3JrdWNTUlNaUno2T3M3Y0h6amZUcEg5YlEzX1pWWDY0MDVvVVlPa2NobGhSOEd3V2tlSEphbWh0U3pKcEdYcTRqQzRrRC0yX1JUdEJCZTFCUUhpVThmNlJqeFFMMHd2WG5KTTM?oc=5",
-              "source": "人民日报"
-            },
-            {
               "title": "中美就吉隆坡经贸磋商联合安排延期达成共识 - 人民网财经",
               "summary": "中美就吉隆坡经贸磋商联合安排延期达成共识 人民网财经",
               "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zd09uLVNqTk56dE9TS2czak5HRFNNV0FrckJaQ3dTNjVqeUJNeXB3YURHWmJkWWU3V1pZNjBCelVpTVVnY3dSY2NFNm9FM1hyZk02eW1Dbm5fODVrT2VPUU1HSHN0dzlhTkZsNW5R?oc=5",
+              "source": "人民日报"
+            },
+            {
+              "title": "责编：王 平 张 盼 邮箱：gtbhwb@people.cn - 人民日报",
+              "summary": "责编：王 平 张 盼 邮箱：gtbhwb@people.cn 人民日报",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcDV3N0hXWjhlVFhWdTBMYTZaNXZUUndOZ3JrdWNTUlNaUno2T3M3Y0h6amZUcEg5YlEzX1pWWDY0MDVvVVlPa2NobGhSOEd3V2tlSEphbWh0U3pKcEdYcTRqQzRrRC0yX1JUdEJCZTFCUUhpVThmNlJqeFFMMHd2WG5KTTM?oc=5",
               "source": "人民日报"
             },
             {
@@ -54,15 +85,15 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-              "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-              "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+              "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+              "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas…",
+              "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
             {
-              "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ce…",
-              "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-              "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+              "title": "China warns of global economic chaos over US chip law",
+              "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+              "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             }
           ]
@@ -88,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Upskilling is key amid AI change, says Marriott Vacations Worldwide CHRO",
-              "summary": "I see the future of AI as exciting, disruptive, and fast. Marriott Vacations Worldwide is a hospitality company that provides vacation exper…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ea2bc18c54b628c5812ba271355dc&url=https%3a%2f%2fwww.reuters.com%2fvideo%2fwatch%2fidRW558014122026RP1%2f&c=16627963338460867918&mkt=en-us",
+              "title": "US artist puts Mary in keffiyeh on Bethlehem barrier for Christmas",
+              "summary": "The Christmas story starting in Bethlehem, and Bethlehem existing in modern-day occupied Palestine, and Palestinians being under Oppression,…",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eef7227884e9da9df859b49e4887b&url=https%3a%2f%2fwww.reuters.com%2fvideo%2fwatch%2fidRW761625122026RP1%2f&c=17448335581680053095&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -104,37 +135,35 @@
         {
           "rank": 1,
           "title": "后会友期节目组太傲慢了",
-          "hot_value": "766761",
+          "hot_value": "453881",
           "link": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23"
         },
         {
           "rank": 2,
           "title": "麦当劳回应河南餐厅暂停营业",
-          "hot_value": "457042",
+          "hot_value": "322002",
           "link": "https://s.weibo.com/weibo?q=%23%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A%23"
         },
         {
           "rank": 3,
-          "title": "后会友期 芒果赚翻了",
-          "hot_value": "383839",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86%23"
+          "title": "我是家乡代言人",
+          "hot_value": "260622",
+          "link": "https://s.weibo.com/weibo?q=%23%E6%88%91%E6%98%AF%E5%AE%B6%E4%B9%A1%E4%BB%A3%E8%A8%80%E4%BA%BA%23"
         },
         {
           "rank": 4,
-          "title": "金晨曾回应庆余年2叶灵儿换角事件",
-          "hot_value": "383045",
-          "link": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E6%9B%BE%E5%9B%9E%E5%BA%94%E5%BA%86%E4%BD%99%E5%B9%B42%E5%8F%B6%E7%81%B5%E5%84%BF%E6%8D%A2%E8%A7%92%E4%BA%8B%E4%BB%B6%23"
+          "title": "微博星竞巅峰之夜浙江站",
+          "hot_value": "242051",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%BE%AE%E5%8D%9A%E6%98%9F%E7%AB%9E%E5%B7%85%E5%B3%B0%E4%B9%8B%E5%A4%9C%E6%B5%99%E6%B1%9F%E7%AB%99%23"
         },
         {
           "rank": 5,
-          "title": "保洁大叔直播包饺子赞助超一年工资",
-          "hot_value": "374693",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%9B%B4%E6%92%AD%E5%8C%85%E9%A5%BA%E5%AD%90%E8%B5%9E%E5%8A%A9%E8%B6%85%E4%B8%80%E5%B9%B4%E5%B7%A5%E8%B5%84%23"
+          "title": "厉娜 想和好",
+          "hot_value": "105856",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%8E%89%E5%A8%9C%20%E6%83%B3%E5%92%8C%E5%A5%BD%23"
         }
       ]
     }
   ],
-  "errors": [
-    "新华社: 必应搜索失败(HTTP 200，但解析出0条内容（可能页面结构变化或被限流）)；谷歌新闻搜索也失败(429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anews.cn&hl=zh-CN&gl=CN&ceid=CN:zh-Hans)"
-  ]
+  "errors": []
 }
