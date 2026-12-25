@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 17:58:58 (北京时间)",
+  "updated_at": "2026-12-26 01:07:09 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -7,38 +7,7 @@
       "sources": [
         {
           "source_name": "新华社",
-          "items": [
-            {
-              "title": "特朗普称将在几周内决定是否对古巴采取军事行动 - 新华网",
-              "summary": "特朗普称将在几周内决定是否对古巴采取军事行动 新华网",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmUndhNVpPeGY4eWtVZEllOUVZZjh4TmRWMXR6ZmVZVERJRHJZQjFSN0NQVlpZUkFvRVk3dkxqeXdMLXdZcHdxUHhlc3pQRnJxRU1wc0p1QjAtTkk3bmh4WkR0QWM0Tmg3dzNDUkM0VVVMa29lZ3RfUzRfRzJ3bXc?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "巴基斯坦总理下令对自杀式爆炸袭击展开调查 - 新华网",
-              "summary": "巴基斯坦总理下令对自杀式爆炸袭击展开调查 新华网",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3YUhkQ3pET3B0d0NpN3JaTVlZTFdscDQzWHV5UkZVMFNZTGNqS0NPQWVEc1JERWxCcFlJcE01ZGc5cTlZNmdzdXdXR2VqWGxndk56M2F5WFJSMlc5Nmp4QldDeDFMNFJkNFlBTktoOWxlbG1PRkJqNTg1SXo1WjQ?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "乌克兰提议“不间断”节日停火 俄方称未讨论该安排 - 新华网",
-              "summary": "乌克兰提议“不间断”节日停火 俄方称未讨论该安排 新华网",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9INVAwRXp5Wl9UdG41WEJoX0o3Sl9SOVZGMUYzdWJHbUpJVnRNVmRpR2V6RkJHaV9NY1N1bzNmOXEybUtRaGtmeWRZTkQ4OXRlNFNPbzZ2Z1hHR01XSzJDYmtRTUhhQ2lxZ0hMVFNxVFp3SFRfQUo4WWZLMDFBblk?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "石谋军同志任黑龙江省委副书记、省政府党组书记 - 新华网",
-              "summary": "石谋军同志任黑龙江省委副书记、省政府党组书记 新华网",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ1NBd1dTR0daX2xKcGVaR1JGZUtxc3lHaGtQdFpONGhMZ1pUU0E2S1Rjd1JVMTVxQVZqckVRbXQyT0lWMVJKVVplX2R1MVo1SzBpeXpxSF9qRmxtZGRQaEhrSEIwOVVnNVhBMGNNcTFvVW1SUzlSSGdsVmUyVlkwdTNYSQ?oc=5",
-              "source": "新华社"
-            },
-            {
-              "title": "新华网_首都消费新场景 - 新华网",
-              "summary": "新华网_首都消费新场景 新华网",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53SnhwWUJJTGpyUHV0eUttNkdTTXNfRnpRV1RMb044RWRmeGl6US05YVJnOENzWEZvRm4zSjdjUlRieUpsRWdZS1pJOGhqZ1hOVG1uVG9Wckc?oc=5",
-              "source": "新华社"
-            }
-          ]
+          "items": []
         },
         {
           "source_name": "人民日报",
@@ -56,6 +25,12 @@
               "source": "人民日报"
             },
             {
+              "title": "中美就吉隆坡经贸磋商联合安排延期达成共识 - 人民网财经",
+              "summary": "中美就吉隆坡经贸磋商联合安排延期达成共识 人民网财经",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zd09uLVNqTk56dE9TS2czak5HRFNNV0FrckJaQ3dTNjVqeUJNeXB3YURHWmJkWWU3V1pZNjBCelVpTVVnY3dSY2NFNm9FM1hyZk02eW1Dbm5fODVrT2VPUU1HSHN0dzlhTkZsNW5R?oc=5",
+              "source": "人民日报"
+            },
+            {
               "title": "责编：王 平 汪灵犀 邮箱：gtbhwb@people.cn - 人民日报",
               "summary": "责编：王 平 汪灵犀 邮箱：gtbhwb@people.cn 人民日报",
               "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWHRaQWgxNlZuWk5OM3NsdzBqSWl2WTJaM0JXMDY5bFV4ZlV3RDQyVXhLa3BLTmRTME5halE3WncwbnhVWm9rbElZZWVBNm5vRUdvSVlLTDJ0QjYzVUhQRkhxUlItR212X3Y1NllMR1FwN2U0TW5yVUNDOGZ1M1hadEJHNmM?oc=5",
@@ -65,12 +40,6 @@
               "title": "责编：王 平 汪灵犀 邮箱：gtbhwb@people.cn - 人民日报",
               "summary": "责编：王 平 汪灵犀 邮箱：gtbhwb@people.cn 人民日报",
               "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZU5fei1WbEF4enF2TEpSWWtUeXJCQTJoWmt1VlpOZXl0OXpjU1ZwaW1xRXdSTGFjVkJOOC1PeVBTYU1XejFyQWJwZG5rX29RNEMtNmcyQ3A4bFl6UjhOTHVVcTFZSFNLSEtocG5WMHNwNEppS1kwNkZ1TmZKX09iM0RhODY?oc=5",
-              "source": "人民日报"
-            },
-            {
-              "title": "责编：王 平 汪灵犀 邮箱：gtbhwb@people.cn - 人民日报",
-              "summary": "责编：王 平 汪灵犀 邮箱：gtbhwb@people.cn 人民日报",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUHRuem1wUjhNN185WjNDcXlWQlBqU3VyeE54cU90bHVqWWNYLTZfSko2TXdRY2JDM01TY0JvRjFOejV4dktITnMwbEp4a1VWYS1hc0NMbmlZaFU4M2pOMm56QzNjTV9pX2ppQXBTQW0xWTRTak5XWVU5Y2thamFJRUJ5YmI?oc=5",
               "source": "人民日报"
             }
           ]
@@ -85,8 +54,8 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-              "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+              "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+              "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
               "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
@@ -119,9 +88,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
-              "summary": "Former Bangladeshi Prime Minister Sheikh Hasina wants to return home this month from New Delhi, where she has been living in exile since a s…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e3e61c94e4e83bcda1cd9100fea61&url=https%3a%2f%2fwww.reuters.com%2fworld%2fasia-pacific%2fwhy-is-sheikh-hasinas-planned-return-bangladesh-contentious-2026-12-25%2f&c=12085290831450265342&mkt=en-us",
+              "title": "Upskilling is key amid AI change, says Marriott Vacations Worldwide CHRO",
+              "summary": "I see the future of AI as exciting, disruptive, and fast. Marriott Vacations Worldwide is a hospitality company that provides vacation exper…",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ea2bc18c54b628c5812ba271355dc&url=https%3a%2f%2fwww.reuters.com%2fvideo%2fwatch%2fidRW558014122026RP1%2f&c=16627963338460867918&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,36 +103,38 @@
       "items": [
         {
           "rank": 1,
-          "title": "后会友期 耍我",
-          "hot_value": "1767145",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%80%8D%E6%88%91%23"
+          "title": "后会友期节目组太傲慢了",
+          "hot_value": "766761",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23"
         },
         {
           "rank": 2,
-          "title": "香港中文大学深圳经管学院发声",
-          "hot_value": "1451443",
-          "link": "https://s.weibo.com/weibo?q=%23%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%A6%E6%B7%B1%E5%9C%B3%E7%BB%8F%E7%AE%A1%E5%AD%A6%E9%99%A2%E5%8F%91%E5%A3%B0%23"
+          "title": "麦当劳回应河南餐厅暂停营业",
+          "hot_value": "457042",
+          "link": "https://s.weibo.com/weibo?q=%23%E9%BA%A6%E5%BD%93%E5%8A%B3%E5%9B%9E%E5%BA%94%E6%B2%B3%E5%8D%97%E9%A4%90%E5%8E%85%E6%9A%82%E5%81%9C%E8%90%A5%E4%B8%9A%23"
         },
         {
           "rank": 3,
-          "title": "三十项举措护航民营经济高质量发展",
-          "hot_value": "1116706",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%89%E5%8D%81%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%23"
+          "title": "后会友期 芒果赚翻了",
+          "hot_value": "383839",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E8%8A%92%E6%9E%9C%E8%B5%9A%E7%BF%BB%E4%BA%86%23"
         },
         {
           "rank": 4,
-          "title": "马天宇回应不和好",
-          "hot_value": "1038199",
-          "link": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%9B%9E%E5%BA%94%E4%B8%8D%E5%92%8C%E5%A5%BD%23"
+          "title": "金晨曾回应庆余年2叶灵儿换角事件",
+          "hot_value": "383045",
+          "link": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%99%A8%E6%9B%BE%E5%9B%9E%E5%BA%94%E5%BA%86%E4%BD%99%E5%B9%B42%E5%8F%B6%E7%81%B5%E5%84%BF%E6%8D%A2%E8%A7%92%E4%BA%8B%E4%BB%B6%23"
         },
         {
           "rank": 5,
-          "title": "上海司机一天跑3600像回十年前",
-          "hot_value": "948090",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E6%B5%B7%E5%8F%B8%E6%9C%BA%E4%B8%80%E5%A4%A9%E8%B7%913600%E5%83%8F%E5%9B%9E%E5%8D%81%E5%B9%B4%E5%89%8D%23"
+          "title": "保洁大叔直播包饺子赞助超一年工资",
+          "hot_value": "374693",
+          "link": "https://s.weibo.com/weibo?q=%23%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E7%9B%B4%E6%92%AD%E5%8C%85%E9%A5%BA%E5%AD%90%E8%B5%9E%E5%8A%A9%E8%B6%85%E4%B8%80%E5%B9%B4%E5%B7%A5%E8%B5%84%23"
         }
       ]
     }
   ],
-  "errors": []
+  "errors": [
+    "新华社: 必应搜索失败(HTTP 200，但解析出0条内容（可能页面结构变化或被限流）)；谷歌新闻搜索也失败(429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anews.cn&hl=zh-CN&gl=CN&ceid=CN:zh-Hans)"
+  ]
 }
