@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 10:47:34 (北京时间)",
+  "updated_at": "2026-12-26 17:30:56 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -8,6 +8,12 @@
         {
           "source_name": "新华社",
           "items": [
+            {
+              "title": "以防长呼吁调查内塔尼亚胡卸任前下令备战伊朗一事 - 新华网",
+              "summary": "以防长呼吁调查内塔尼亚胡卸任前下令备战伊朗一事 新华网",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0c3JybUZySXRJUTNhOUp0T1BwUmE1bTVxbDJjT1c3RE5kUFJ2TlQxalR5R3pnMEVOUF9LYVREUi1DWm85WVIxdFMtZW5seVQ0aE9Rb0xNaVFpSmpoWkg4c2xLajlfbzBaLTRMNTZqRGt1dVQ2Q2JaQmktbDhoTEU?oc=5",
+              "source": "新华社"
+            },
             {
               "title": "特朗普称将在几周内决定是否对古巴采取军事行动 - 新华网",
               "summary": "特朗普称将在几周内决定是否对古巴采取军事行动 新华网",
@@ -31,12 +37,6 @@
               "summary": "石谋军同志任黑龙江省委副书记、省政府党组书记 新华网",
               "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ1NBd1dTR0daX2xKcGVaR1JGZUtxc3lHaGtQdFpONGhMZ1pUU0E2S1Rjd1JVMTVxQVZqckVRbXQyT0lWMVJKVVplX2R1MVo1SzBpeXpxSF9qRmxtZGRQaEhrSEIwOVVnNVhBMGNNcTFvVW1SUzlSSGdsVmUyVlkwdTNYSQ?oc=5",
               "source": "新华社"
-            },
-            {
-              "title": "公安机关依法严打元旦春节期间食品领域突出犯罪 - 新华网",
-              "summary": "公安机关依法严打元旦春节期间食品领域突出犯罪 新华网",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yVnlwMWJXa0twaDBUWFRTN2NtT2xuWTFNYlFTUi1uVEdsUWhCcWhyWDc4WVVGLVVodVBMclhoWDFSRC1ZcG5sQXd4SlY4T20zaC10bjlDSERvRjNmc1J4YnZsbGhwLVJCUUx6elhSeEpZX29lemJFdWltOHU0bTA?oc=5",
-              "source": "新华社"
             }
           ]
         },
@@ -50,15 +50,15 @@
               "source": "人民日报"
             },
             {
-              "title": "责编：王 平 张 盼 邮箱：gtbhwb@people.cn - 人民日报",
-              "summary": "责编：王 平 张 盼 邮箱：gtbhwb@people.cn 人民日报",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcDV3N0hXWjhlVFhWdTBMYTZaNXZUUndOZ3JrdWNTUlNaUno2T3M3Y0h6amZUcEg5YlEzX1pWWDY0MDVvVVlPa2NobGhSOEd3V2tlSEphbWh0U3pKcEdYcTRqQzRrRC0yX1JUdEJCZTFCUUhpVThmNlJqeFFMMHd2WG5KTTM?oc=5",
-              "source": "人民日报"
-            },
-            {
               "title": "持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 - 人民网",
               "summary": "持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 人民网",
               "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BN0J1WmNxS0hTVjJjNGhuVlE1ams2R2dsOFNIRzc1UXlTMVdwWEM4Q25MX0FBUnI2Z2JUT3VRRlJkWVZ5aW1DZUJRenQ2cHJ4c01vZ3lQZjRFOFoweklyQ21EdUJPVE1tRmE4ZURwZw?oc=5",
+              "source": "人民日报"
+            },
+            {
+              "title": "责编：王 平 张 盼 邮箱：gtbhwb@people.cn - 人民日报",
+              "summary": "责编：王 平 张 盼 邮箱：gtbhwb@people.cn 人民日报",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcDV3N0hXWjhlVFhWdTBMYTZaNXZUUndOZ3JrdWNTUlNaUno2T3M3Y0h6amZUcEg5YlEzX1pWWDY0MDVvVVlPa2NobGhSOEd3V2tlSEphbWh0U3pKcEdYcTRqQzRrRC0yX1JUdEJCZTFCUUhpVThmNlJqeFFMMHd2WG5KTTM?oc=5",
               "source": "人民日报"
             },
             {
@@ -85,15 +85,15 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-              "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+              "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says…",
+              "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
               "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
             {
-              "title": "China warns of global economic chaos over US chip law",
-              "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-              "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+              "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+              "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             }
           ]
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "Iranians hope for peace as Christmas season lights up Tehran",
-              "summary": "Iranians marked the Christmas season and expressed hopes for peace and better days in the new year on Friday (December 25) in Tehran.",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f2ac5868644c0b94508cf70083b91&url=https%3a%2f%2fwww.reuters.com%2fvideo%2fwatch%2fidRW762126122026RP1%2f&c=15432912226332181547&mkt=en-us",
+              "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+              "summary": "An attack by Boko ‌Haram militants killed 56 Chadian soldiers and injured 145 others, the army said in a statement late on Friday, one of th…",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f894ffd5a4f0c9971ad93dfc8513c&url=https%3a%2f%2fwww.reuters.com%2fworld%2fafrica%2fboko-haram-attack-kills-56-chadian-soldiers-army-statement-says-2026-12-26%2f&c=17361011862717056965&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "后会友期节目组太傲慢了",
-          "hot_value": "1148739",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E5%A4%AA%E5%82%B2%E6%85%A2%E4%BA%86%23"
+          "title": "四川泸州地震",
+          "hot_value": "1894686",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%B7%9E%E5%9C%B0%E9%9C%87%23"
         },
         {
           "rank": 2,
-          "title": "詹姆斯vs詹姆斯",
-          "hot_value": "817862",
-          "link": "https://s.weibo.com/weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AFvs%E8%A9%B9%E5%A7%86%E6%96%AF%23"
+          "title": "10元咖啡10元肠粉100块没了",
+          "hot_value": "935730",
+          "link": "https://s.weibo.com/weibo?q=%2310%E5%85%83%E5%92%96%E5%95%A110%E5%85%83%E8%82%A0%E7%B2%89100%E5%9D%97%E6%B2%A1%E4%BA%86%23"
         },
         {
           "rank": 3,
-          "title": "30项硬举措护航民营经济",
-          "hot_value": "664892",
-          "link": "https://s.weibo.com/weibo?q=%2330%E9%A1%B9%E7%A1%AC%E4%B8%BE%E6%8E%AA%E6%8A%A4%E8%88%AA%E6%B0%91%E8%90%A5%E7%BB%8F%E6%B5%8E%23"
+          "title": "财政加码投资于人厚植民生福祉",
+          "hot_value": "722663",
+          "link": "https://s.weibo.com/weibo?q=%23%E8%B4%A2%E6%94%BF%E5%8A%A0%E7%A0%81%E6%8A%95%E8%B5%84%E4%BA%8E%E4%BA%BA%E5%8E%9A%E6%A4%8D%E6%B0%91%E7%94%9F%E7%A6%8F%E7%A5%89%23"
         },
         {
           "rank": 4,
-          "title": "在编教师直播间大肆宣扬教师身份",
-          "hot_value": "529682",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E7%9B%B4%E6%92%AD%E9%97%B4%E5%A4%A7%E8%82%86%E5%AE%A3%E6%89%AC%E6%95%99%E5%B8%88%E8%BA%AB%E4%BB%BD%23"
+          "title": "比亚迪第3000座闪充高速站",
+          "hot_value": "708325",
+          "link": "https://s.weibo.com/weibo?q=%23%E6%AF%94%E4%BA%9A%E8%BF%AA%E7%AC%AC3000%E5%BA%A7%E9%97%AA%E5%85%85%E9%AB%98%E9%80%9F%E7%AB%99%23"
         },
         {
           "rank": 5,
-          "title": "中国AI公司拒绝向Anthropic授权",
-          "hot_value": "463384",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83%23"
+          "title": "豆包反复提醒男子就医查出颅内出血",
+          "hot_value": "683911",
+          "link": "https://s.weibo.com/weibo?q=%23%E8%B1%86%E5%8C%85%E5%8F%8D%E5%A4%8D%E6%8F%90%E9%86%92%E7%94%B7%E5%AD%90%E5%B0%B1%E5%8C%BB%E6%9F%A5%E5%87%BA%E9%A2%85%E5%86%85%E5%87%BA%E8%A1%80%23"
         }
       ]
     }
