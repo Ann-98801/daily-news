@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 17:27:07 (北京时间)",
+  "updated_at": "2027-01-02 01:58:35 (北京时间)",
   "sections": [
     {
       "id": "domestic",
@@ -44,6 +44,12 @@
           "source_name": "人民日报",
           "items": [
             {
+              "title": "责编：王 平 金 晨 邮箱：gtbhwb@people.cn - 人民日报",
+              "summary": "责编：王 平 金 晨 邮箱：gtbhwb@people.cn 人民日报",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY1A4TmhESDQ1VVJQUXU3UExmbWgxbk55ajNweE12YmFyN2JROVk5Wkl4ZDliUUNXSy1oZV96ZExRN244OVdUN3k4N3JQS0lWUWdYbVhZMno2WUhVSlA4R3Q4UWlRREtWLWM3NVQyZ1U3c1NkUmlTcVRXaGVFeFc5Z1k5SQ?oc=5",
+              "source": "人民日报"
+            },
+            {
               "title": "责编：任成琦 金 晨 邮箱：gtbhwb@people.cn - 人民日报",
               "summary": "责编：任成琦 金 晨 邮箱：gtbhwb@people.cn 人民日报",
               "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlZtZmRSc3JxVlFodHktdDJ1X2t6RVo4bTlMOVIteW5PWEFjMU5zaGVRcUR6TEJVSGVvT0wzUmpaVVRGQ2IyRWJ6TE45d2ppWkQ5SmhObzhJUnc5djVuTWRGQVUybG1qY3lGUE1KNnd2aV9wYjJEbjFLa3RKbTdEQ1Z0Yw?oc=5",
@@ -66,12 +72,6 @@
               "summary": "云南昆明：老机场更新成公园【2】 人民网-图片频道",
               "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuenhkMWR1cFYxa1RUYlp4WVZpSm9PM1MwSWoxbWJEZzRRN1FhLVpSa0FYclBkZXNFNF9BckxzRUV5VnB0WHI4TGxCRlFHN3h3Uk1GMVEya3phTUNCLTJaaE1OT25qbU1HdEpz?oc=5",
               "source": "人民日报"
-            },
-            {
-              "title": "陈伟：将匠心谱入钢铁荣光 - 人民网",
-              "summary": "陈伟：将匠心谱入钢铁荣光 人民网",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5dkV4QWk3UzZKTWsxUm9IaWhibXIyWkE3a1ZZM3E5OFFTampkako3NUgyZDVTMDRVOEtrMDlwMnc0VWg1ek5pUkNjSTQwQWZoWVo0OTlGa3dTcXFyRG5Jai1tUWFZTW9IanFfZEFB?oc=5",
-              "source": "人民日报"
             }
           ]
         }
@@ -85,15 +85,15 @@
           "source_name": "BBC",
           "items": [
             {
-              "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-              "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-              "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leav…",
+              "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             },
             {
-              "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighin…",
-              "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-              "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+              "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+              "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+              "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
               "source": "BBC"
             }
           ]
@@ -119,9 +119,9 @@
           "source_name": "路透社 Reuters",
           "items": [
             {
-              "title": "India's Maruti Suzuki says dealer inventory at just one day after fire incident…",
-              "summary": "Maruti Suzuki India's ​dealer inventory ‌has fallen to ​just one ​day and factory ⁠inventory ​has fallen to ​zero as a fire at ​a ​supplier…",
-              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37716a0ec8421f91ddb0b0fb0b130f&url=https%3a%2f%2fwww.reuters.com%2fworld%2findia%2findias-maruti-suzuki-says-dealer-inventory-just-one-day-after-fire-incident-2027-01-01%2f&c=13965759767037231955&mkt=en-us",
+              "title": "Europeans take the plunge into chilly waters on New Year's Day",
+              "summary": "Historic election gains put new faces in power as Congress convenes The new Congress convenes on Sunday, two months after Democrats flipped…",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37e949b2d14af495b01a98d26a63c1&url=https%3a%2f%2fwww.reuters.com%2fvideo%2fwatch%2fidRW861501012027RP1%2f&c=15549495966985750741&mkt=en-us",
               "source": "路透社 Reuters"
             }
           ]
@@ -134,33 +134,33 @@
       "items": [
         {
           "rank": 1,
-          "title": "2027新年贺词",
-          "hot_value": "1002502",
-          "link": "https://s.weibo.com/weibo?q=%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23"
+          "title": "3.5亿台iPhone或面临威胁",
+          "hot_value": "385256",
+          "link": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23"
         },
         {
           "rank": 2,
-          "title": "安徽卫视跨年主持人演员观众都是AI",
-          "hot_value": "751367",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI%23"
+          "title": "129万抗癌针纳入医保后患者自付10万",
+          "hot_value": "341592",
+          "link": "https://s.weibo.com/weibo?q=%23129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E6%82%A3%E8%80%85%E8%87%AA%E4%BB%9810%E4%B8%87%23"
         },
         {
           "rank": 3,
-          "title": "带着热爱和期许一起奔赴2027年",
-          "hot_value": "551416",
-          "link": "https://s.weibo.com/weibo?q=%23%E5%B8%A6%E7%9D%80%E7%83%AD%E7%88%B1%E5%92%8C%E6%9C%9F%E8%AE%B8%E4%B8%80%E8%B5%B7%E5%A5%94%E8%B5%B42027%E5%B9%B4%23"
+          "title": "足迹2026",
+          "hot_value": "317894",
+          "link": "https://s.weibo.com/weibo?q=%23%E8%B6%B3%E8%BF%B92026%23"
         },
         {
           "rank": 4,
-          "title": "上美团外卖喝新年的第一杯奶茶",
-          "hot_value": "533961",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%8A%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%96%E5%96%9D%E6%96%B0%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%AF%E5%A5%B6%E8%8C%B6%23"
+          "title": "贾玲隔两三天才回刘德华微信",
+          "hot_value": "308840",
+          "link": "https://s.weibo.com/weibo?q=%23%E8%B4%BE%E7%8E%B2%E9%9A%94%E4%B8%A4%E4%B8%89%E5%A4%A9%E6%89%8D%E5%9B%9E%E5%88%98%E5%BE%B7%E5%8D%8E%E5%BE%AE%E4%BF%A1%23"
         },
         {
           "rank": 5,
-          "title": "一诺到底送了多少个皮肤",
-          "hot_value": "507778",
-          "link": "https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%AF%BA%E5%88%B0%E5%BA%95%E9%80%81%E4%BA%86%E5%A4%9A%E5%B0%91%E4%B8%AA%E7%9A%AE%E8%82%A4%23"
+          "title": "周深演唱会获得吉尼斯世界纪录",
+          "hot_value": "307932",
+          "link": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E6%B7%B1%E6%BC%94%E5%94%B1%E4%BC%9A%E8%8E%B7%E5%BE%97%E5%90%89%E5%B0%BC%E6%96%AF%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%23"
         }
       ]
     }
